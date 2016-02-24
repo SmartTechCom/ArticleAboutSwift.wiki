@@ -1,1 +1,4 @@
-Welcome to the ArticleAboutSwift wiki!
+# Welcome！
+这里 收集/发布 一些比较好的Swift技术类文章
+
+大家发现好文章，按照分类贴上来吧~
