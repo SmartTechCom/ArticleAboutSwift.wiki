@@ -5,7 +5,7 @@
 
 ##其他
 - [在同一个工程中使用Swift 和 Object-C](http://www.cocoachina.com/swift/20150707/12437.html)
-
+- [为GitHub配置SSH](http://justcoding.iteye.com/blog/1829693)
 
 # 代码区
 
