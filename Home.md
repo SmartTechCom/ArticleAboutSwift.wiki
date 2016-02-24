@@ -8,6 +8,7 @@
 
 - [HACKING WITH SWIFT](https://www.hackingwithswift.com)
 
+- [为GitHub配置SSH](http://justcoding.iteye.com/blog/1829693)
 
 # 代码区
 
