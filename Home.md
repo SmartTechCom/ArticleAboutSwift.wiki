@@ -8,10 +8,14 @@
 
 - [为GitHub配置SSH](http://justcoding.iteye.com/blog/1829693)
 
+- [Swift学习: 从Objective-C到Swift](https://github.com/100mango/zen/blob/master/Swift学习：从Objective-C到Swift/Swift学习：从Objective-C到Swift.md)
+
 ##整书
 - [《The Swift Programming Language》中文版](http://wiki.jikexueyuan.com/project/swift/)
 
 - [HACKING WITH SWIFT](https://www.hackingwithswift.com)
+
+- [Swift开发这周刊](http://swiftweekly.cn/archive.html)
 
 # 代码区
 
