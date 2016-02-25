@@ -2,8 +2,12 @@
 
 ##语法类
 - [谈谈闭包——以Swift为例](http://www.infoq.com/cn/articles/talk-about-closure-taking-swift-as-example#rd)
-- [Swift传值：代理、通知、闭包(Block)](http://blog.csdn.net/zhangjitao_boke/article/category/6086388)
-
+- Swift传值系列
+    - [属性传值](http://blog.csdn.net/zhangjitao_boke/article/details/50606185)
+    - [代理传值](http://blog.csdn.net/zhangjitao_boke/article/details/50606707)
+    - [闭包传值](http://blog.csdn.net/zhangjitao_boke/article/details/50607325)
+    - [通知传值](http://blog.csdn.net/zhangjitao_boke/article/details/50607818)
+    - [单例传值](http://blog.csdn.net/zhangjitao_boke/article/details/50608066)
 ##其他
 - [在同一个工程中使用Swift 和 Object-C](http://www.cocoachina.com/swift/20150707/12437.html)
 
