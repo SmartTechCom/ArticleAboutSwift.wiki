@@ -8,7 +8,9 @@
 
 - [为GitHub配置SSH](http://justcoding.iteye.com/blog/1829693)
 
+### OC vs Swift
 - [Swift学习: 从Objective-C到Swift](https://github.com/100mango/zen/blob/master/Swift学习：从Objective-C到Swift/Swift学习：从Objective-C到Swift.md)
+- [改用swift来思考](http://www.jianshu.com/p/a9543d3dc715)
 
 ##整书
 - [《The Swift Programming Language》中文版](http://wiki.jikexueyuan.com/project/swift/)
