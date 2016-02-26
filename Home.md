@@ -11,8 +11,8 @@
 
 ##其他
 - [在同一个工程中使用Swift 和 Object-C](http://www.cocoachina.com/swift/20150707/12437.html)
-
 - [为GitHub配置SSH](http://justcoding.iteye.com/blog/1829693)
+- [(译)Carthage 使用说明](http://devtian.me/2015/08/11/translate-carthage-readme/)
 
 ### OC vs Swift
 - [Swift学习: 从Objective-C到Swift](https://github.com/100mango/zen/blob/master/Swift学习：从Objective-C到Swift/Swift学习：从Objective-C到Swift.md)
@@ -20,9 +20,7 @@
 
 ##整书
 - [《The Swift Programming Language》中文版](http://wiki.jikexueyuan.com/project/swift/)
-
 - [HACKING WITH SWIFT](https://www.hackingwithswift.com)
-
 - [Swift开发这周刊](http://swiftweekly.cn/archive.html)
 
 # 代码区
