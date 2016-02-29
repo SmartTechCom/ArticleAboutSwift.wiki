@@ -33,3 +33,4 @@
 
 # 其他资料区
 - [swift开发者大会视频](http://www.imooc.com/learn/600)
+- [swift开发者大会相关资源](https://github.com/atConf/atswift-2016-resources)
