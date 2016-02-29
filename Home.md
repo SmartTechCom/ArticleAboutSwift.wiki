@@ -1,5 +1,8 @@
 # 文章区
 
+##规范类
+- [API设计规范 - Swift官方版](https://swift.org/documentation/api-design-guidelines/)
+
 ##语法类
 - [谈谈闭包——以Swift为例](http://www.infoq.com/cn/articles/talk-about-closure-taking-swift-as-example#rd)
 - Swift传值系列
