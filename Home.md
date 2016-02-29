@@ -30,3 +30,6 @@
 - [A Swift mailing list client](https://github.com/matthewpalmer/Charter)
 
 ##优秀控件
+
+# 其他资料区
+- [swift开发者大会视频](http://www.imooc.com/learn/600)
