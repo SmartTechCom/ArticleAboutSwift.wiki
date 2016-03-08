@@ -11,6 +11,7 @@
     - [闭包传值](http://blog.csdn.net/zhangjitao_boke/article/details/50607325)
     - [通知传值](http://blog.csdn.net/zhangjitao_boke/article/details/50607818)
     - [单例传值](http://blog.csdn.net/zhangjitao_boke/article/details/50608066)
+- [泛型](http://www.jianshu.com/p/c718a35e3c4a)
 
 ##其他
 - [在同一个工程中使用Swift 和 Object-C](http://www.cocoachina.com/swift/20150707/12437.html)
