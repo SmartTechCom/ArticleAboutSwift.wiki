@@ -28,6 +28,7 @@
 - [《The Swift Programming Language》中文版](http://wiki.jikexueyuan.com/project/swift/)
 - [HACKING WITH SWIFT](https://www.hackingwithswift.com)
 - [Swift开发这周刊](http://swiftweekly.cn/archive.html)
+- [swift-programming](https://medium.com/swift-programming)
 
 # 代码区
 
