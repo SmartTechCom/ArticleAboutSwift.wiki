@@ -38,6 +38,8 @@
 
 ##优秀控件
 - [WaveLoadingView](https://github.com/liuzhiyi1992/WaveLoadingView)
+- [GaugeKit](https://github.com/skywinder/GaugeKit)
+- [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView)
 
 ##其他资料区
 - [swift开发者大会视频](http://www.imooc.com/learn/600)
