@@ -43,4 +43,4 @@
 - [swift开发者大会相关资源](https://github.com/atConf/atswift-2016-resources)
 - [R.Swift使用指南](http://www.jianshu.com/p/b453b78c7126?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 - [RxSwift](https://github.com/ReactiveX/RxSwift)
-- [How to be a Programmer]https://github.com/ahangchen/How-to-Be-A-Programmer-CN
+- [How to be a Programmer](https://github.com/ahangchen/How-to-Be-A-Programmer-CN)
