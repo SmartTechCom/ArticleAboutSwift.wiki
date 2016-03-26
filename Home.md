@@ -38,7 +38,8 @@
 
 ##优秀控件
 - [WaveLoadingView](https://github.com/liuzhiyi1992/WaveLoadingView)
-# 其他资料区
+
+##其他资料区
 - [swift开发者大会视频](http://www.imooc.com/learn/600)
 - [swift开发者大会相关资源](https://github.com/atConf/atswift-2016-resources)
 - [R.Swift使用指南](http://www.jianshu.com/p/b453b78c7126?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
