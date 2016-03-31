@@ -54,6 +54,7 @@
 - [R.Swift使用指南](http://www.jianshu.com/p/b453b78c7126?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 - [RxSwift](https://github.com/ReactiveX/RxSwift)
 - [RxSwift 学习指导](http://t.swift.gg/d/2-rxswift)
+- [ReactiveX](https://mcxiaoke.gitbooks.io/rxdocs/content/Intro.html)
 
 ##其他资料区
 - [swift开发者大会视频](http://www.imooc.com/learn/600)
