@@ -25,6 +25,7 @@
 - [(译)Carthage 使用说明](http://devtian.me/2015/08/11/translate-carthage-readme/)
 - [Swift代码中使用OC](http://stackoverflow.com/questions/24002369/how-to-call-objective-c-code-from-swift)
 - [RxSwift文档](http://cocoadocs.org/docsets/RxCocoa/2.2.0/index.html)
+- [meituan](http://tech.meituan.com)
 
 ### OC vs Swift
 - [Swift学习: 从Objective-C到Swift](https://github.com/100mango/zen/blob/master/Swift学习：从Objective-C到Swift/Swift学习：从Objective-C到Swift.md)
