@@ -2,6 +2,7 @@
 
 ##规范类
 - [API设计规范 - Swift官方版](https://swift.org/documentation/api-design-guidelines/)
+- [10 Tips when moving from Objective-C to Swift](https://developers.eure.jp/tech/10-tips-when-moving-from-objective-c-to-swift-en/)
 
 ##架构类
 - [ios-architecture-patterns](https://blog.coding.net/blog/ios-architecture-patterns)
