@@ -8,6 +8,7 @@
 - [ios-architecture-patterns](https://blog.coding.net/blog/ios-architecture-patterns)
 - [APP组件化](http://blog.cnbang.net/tech/3080/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
 - [组件化方案](http://casatwy.com/iOS-Modulization.html?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
+- [Protocol Oriented Programming in Swift](http://www.jianshu.com/p/70663bdeabe7)
 
 ##语法类
 - [谈谈闭包——以Swift为例](http://www.infoq.com/cn/articles/talk-about-closure-taking-swift-as-example#rd)
