@@ -56,6 +56,12 @@
 - [RxSwift 学习指导](http://t.swift.gg/d/2-rxswift)
 - [ReactiveX](https://mcxiaoke.gitbooks.io/rxdocs/content/Intro.html)
 
+##App 性能优化
+- [Instruments Tutorial with Swift](https://www.raywenderlich.com/97886/instruments-tutorial-with-swift-getting-started)
+- [iOS单例ViewController与UIImage对象内存优化](http://blog.talisk.cn/blog/2016/03/30/iOS-Singleton-ViewController-Performance-optimization/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
+- [iOS App性能优化](http://www.hrchen.com/2013/05/performance-with-instruments/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io)
+- [iOS 5 Tech Talk: Michael Jurewitz on Performance Measurement](http://oleb.net/blog/2011/11/ios5-tech-talk-michael-jurewitz-on-performance-measurement/)
+
 ##其他资料区
 - [swift开发者大会视频](http://www.imooc.com/learn/600)
 - [swift开发者大会相关资源](https://github.com/atConf/atswift-2016-resources)
