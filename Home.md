@@ -68,3 +68,4 @@
 - [swift开发者大会相关资源](https://github.com/atConf/atswift-2016-resources)
 - [How to be a Programmer](https://github.com/ahangchen/How-to-Be-A-Programmer-CN)
 - [SwiftGuide](https://github.com/ipader/SwiftGuide?url_type=39&object_type=webpage&pos=1)
+- [react-native-guide](https://github.com/ele828/react-native-guide)
